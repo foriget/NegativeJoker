@@ -76,31 +76,6 @@
 
 ---
 
-### 目录结构
-
-```text
-NegativeJoker/
-├── LICENSE                     # The Unlicense（公有领域开源协议）
-├── README.md                   # 中英双语说明文档
-├── NegativeJoker.json          # Steamodded 模组元数据
-├── config.lua                  # 默认配置文件
-├── main.lua                    # 核心逻辑、配置界面与小丑牌注册
-├── localization/
-│   ├── zh_CN.lua               # 简体中文本地化
-│   └── en-us.lua               # 英文本地化
-└── assets/
-    ├── 1x/
-    │   ├── j_negative_joker.png  # 1x 卡面贴图 (71×95)
-    │   └── icon.png              # 1x 模组图标 (34×34)
-    └── 2x/
-        ├── j_negative_joker.png  # 2x 卡面贴图 (142×190)
-        └── icon.png              # 2x 模组图标 (68×68)
-```
-
-### 作者与开源协议
-
-- **作者**：`yiyi`
-- **协议**：采用 [The Unlicense](LICENSE) 发布至公有领域——任何人可无任何限制地自由复制、修改、分发或用于商业与非商业用途，无需保留署名或源码。
 
 ---
 
@@ -165,7 +140,4 @@ Open **`Mods` → `Negative Joker` → `Config`** in-game to toggle settings (sa
 
 ---
 
-### Author & License
 
-- **Author**: `yiyi`
-- **License**: Released into the public domain under [The Unlicense](LICENSE) — free to copy, modify, publish, use, sell, or distribute for any purpose with zero restrictions.
